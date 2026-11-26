@@ -1,0 +1,15 @@
+{"at":0,"kind":"state","record":{"resource":"run","version":8,"value":"trial"}}
+{"at":1,"kind":"request","record":{"scope":"desk","key":"k","resource":"run","expected":8,"body":"seal"}}
+{"at":2,"kind":"attempt","record":{"scope":"desk","key":"k","worker":"let","lease":"p"}}
+{"at":3,"kind":"worker","record":{"lease":"p","outcome":"unknown"}}
+{"at":4,"kind":"expire","record":{"expires_before":4}}
+{"at":5,"kind":"request","record":{"scope":"desk","key":"k","resource":"run","expected":8,"body":"seal"}}
+{"at":6,"kind":"authority","record":{"lease":"p","resource":"run","expected":8,"outcome":"fenced"}}
+{"at":7,"kind":"attempt","record":{"scope":"desk","key":"k","worker":"right","lease":"q"}}
+{"at":8,"kind":"worker","record":{"lease":"q","outcome":"prepared"}}
+{"at":9,"kind":"worker","record":{"lease":"p","outcome":"prepared"}}
+{"at":10,"kind":"state","record":{"resource":"run","version":9,"value":"new-note"}}
+{"at":11,"kind":"authority","record":{"lease":"q","resource":"run","expected":8,"outcome":"failed_precondition"}}
+{"at":12,"kind":"lookup","record":{"scope":"desk","key":"k"}}
+{"at":13,"kind":"expire","record":{"expires_before":13}}
+{"at":14,"kind":"request","record":{"scope":"desk","key":"k","resource":"run","expected":8,"body":"seal"}}

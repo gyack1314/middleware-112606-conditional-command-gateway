@@ -1,0 +1,11 @@
+{"at":0,"kind":"state","record":{"resource":"run","version":2,"value":"open"}}
+{"at":1,"kind":"request","record":{"scope":"desk","key":"k","resource":"run","expected":2,"body":"close"}}
+{"at":2,"kind":"attempt","record":{"scope":"desk","key":"k","worker":"a","lease":"a1"}}
+{"at":3,"kind":"worker","record":{"lease":"a1","outcome":"unknown"}}
+{"at":4,"kind":"authority","record":{"lease":"a1","resource":"run","expected":2,"outcome":"committed","version":3,"value":"closed"}}
+{"at":5,"kind":"state","record":{"resource":"run","version":4,"value":"reopened"}}
+{"at":6,"kind":"restart","record":{}}
+{"at":7,"kind":"request","record":{"scope":"desk","key":"k","resource":"run","expected":2,"body":"close"}}
+{"at":8,"kind":"request","record":{"scope":"desk","key":"k","resource":"run","expected":4,"body":"close"}}
+{"at":9,"kind":"lookup","record":{"scope":"desk","key":"k"}}
+{"at":10,"kind":"lookup","record":{"resource":"run"}}
