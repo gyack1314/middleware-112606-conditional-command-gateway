@@ -10,3 +10,8 @@ coverage/
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# 网关本地运行快照/演练数据
+.state/
+gateway-snapshot.json
+*.snapshot.json

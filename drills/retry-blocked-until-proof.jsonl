@@ -1,0 +1,14 @@
+{"at":0,"kind":"state","record":{"resource":"round","version":5,"value":"open"}}
+{"at":1,"kind":"request","record":{"scope":"booth-7","key":"close-round","resource":"round","expected":5,"body":"close"}}
+{"at":2,"kind":"attempt","record":{"scope":"booth-7","key":"close-round","worker":"node-a","lease":"L-a"}}
+{"at":3,"kind":"worker","record":{"lease":"L-a","outcome":"unknown"}}
+{"at":4,"kind":"request","record":{"scope":"booth-7","key":"close-round","resource":"round","expected":5,"body":"close"}}
+{"at":5,"kind":"attempt","record":{"scope":"booth-7","key":"close-round","worker":"node-b","lease":"L-b"}}
+{"at":6,"kind":"worker","record":{"lease":"L-a","outcome":"no_effect"}}
+{"at":7,"kind":"attempt","record":{"scope":"booth-7","key":"close-round","worker":"node-b","lease":"L-b"}}
+{"at":8,"kind":"worker","record":{"lease":"L-b","outcome":"prepared"}}
+{"at":9,"kind":"state","record":{"resource":"round","version":6,"value":"admin-correction"}}
+{"at":10,"kind":"authority","record":{"lease":"L-b","resource":"round","expected":5,"outcome":"failed_precondition","current_version":6}}
+{"at":11,"kind":"lookup","record":{"scope":"booth-7","key":"close-round"}}
+{"at":12,"kind":"request","record":{"scope":"booth-7","key":"close-round-v2","resource":"round","expected":6,"body":"close"}}
+{"at":13,"kind":"lookup","record":{"resource":"round"}}
